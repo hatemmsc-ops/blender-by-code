@@ -52,5 +52,4 @@ You write the scene, run Blender in the background, look at the frames and fix t
 ## Rules
 
 1. Look at the frames before you say it works.
-2. Do not copy a real brand's logo or a design that belongs to someone.
-3. Tell the user what you did not check.
+2. Tell the user what you did not check.
